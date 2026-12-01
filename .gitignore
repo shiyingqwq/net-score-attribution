@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+/runs/
+/manifest.tsv
+/external_checks/results/
+/gene_sets/
+/readouts/
+/panel_maturity/
+/atlas_data/
+/analysis/inputs/
+/analysis/results/
+/analysis/pilot/
+/control_outputs/results/

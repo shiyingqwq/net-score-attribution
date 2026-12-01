@@ -1,0 +1,4 @@
+induced_members	simulated	gene_001	gene_002	gene_003	gene_004	gene_005	gene_006	gene_007	gene_008	gene_009	unmeasured_member
+repressed_members	simulated	gene_010	gene_011	gene_012	gene_013	gene_014	gene_015	gene_016	gene_017
+unchanged_members	simulated	gene_036	gene_037	gene_038	gene_039	gene_040	gene_041	gene_042	gene_043	gene_044	gene_045	gene_046	gene_047
+unmeasured	simulated	other_gene
